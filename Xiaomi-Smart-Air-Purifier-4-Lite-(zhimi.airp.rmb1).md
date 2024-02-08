@@ -16,3 +16,6 @@
 - You should now be able to use your ESP flashing tool of choice, like `esptool.py` (which is already available in your ESPHome venv)
 - Backup the full flash contents and put it somewhere safe
 - Write the initial ESPHome build
+- Power off the board
+- Remove the `BT` and `GND` connection
+- Power on the board
