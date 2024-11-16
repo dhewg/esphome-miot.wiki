@@ -18,6 +18,9 @@ Unfortunately, for this device there are no connector footprints for the require
 
 There are however, broken out and labelled test-pads, so it's not necessary to solder the wires directly to the tiny pins of the chip.
 
+![image](https://github.com/user-attachments/assets/8a111176-793d-4a1e-b236-95d58f3af396)
+
+
 1. On the back of the board identify test-pads labelled `11`, `12`, `VIN`, (2x) `GND`, `IO0`, and solder wires to them.
    - Identifying two `GND` pads is not necessary, but is easier than soldering 2 wires to the same pad.
 2. With the flasher disconnected from your PC,
