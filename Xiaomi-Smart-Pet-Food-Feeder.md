@@ -8,6 +8,15 @@
 4. **Important!** Take pictures of the connectors. The connectors for the hopper motor and door motor, respectively the connectors for the battery and DC IN, are the same shape, but different colors. Try to not swap any of them when reassembling!
 5. Unplug all the connectors and unscrew the board. We are now ready for flashing.
 
+![image](https://github.com/user-attachments/assets/ee45713c-4934-466b-887c-e1bf83aeb314)
+
+![image](https://github.com/user-attachments/assets/8968e5f5-36f9-45e8-adc7-b09d5f25dd2f)
+
+![image](https://github.com/user-attachments/assets/a04d3281-eb65-42f7-b959-d922a74e0639)
+
+![image](https://github.com/user-attachments/assets/53dc6d8e-37d5-467c-8ae9-0b7094dda938)
+
+
 *Pictures to be added ~soon~*
 
 # Flashing
