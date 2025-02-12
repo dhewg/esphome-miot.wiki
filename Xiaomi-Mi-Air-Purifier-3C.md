@@ -8,3 +8,13 @@ Process is similar to [this](https://github.com/dhewg/esphome-miot/wiki/Xiaomi-S
 More information can also be found [here](https://sourcediver.org/posts/240218_unclouded_purifier/).
 
 As `GPIO0` is not exposed, you need to short the pin directly to GND on the chip in order to get the ESP into bootloader mode.
+
+
+These steps are confirmed working:
+1. Do a manual install (linux preferred) https://esphome.io/guides/installing_esphome.html and create a venv.
+2. create the folder "config" and copy the https://github.com/dhewg/esphome-miot/blob/main/config/zhimi.airp.mb4a.yaml in the config folder.
+![image](https://github.com/user-attachments/assets/e9485a66-fc29-4e70-8103-0fd5109c11f1)
+Also create a secrets.yaml and fill/change accordingly
+3. `esphome compile config/zhimi.airp.mb4a.yaml`
+4. after some time the compiling is complete, a **firmware.factory.bin** will be saved (see path in the terminal)
+5. copy that **firmware.factory.bin** somewhere safe, use https://web.esphome.io/ and select "install" (not first use).
