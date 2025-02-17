@@ -1,6 +1,8 @@
 # Pictures
 ![device](https://github.com/dhewg/esphome-miot/assets/668926/1d99182a-32ca-479b-9dfb-04c6a1bddee1)
 ![inside](https://github.com/dhewg/esphome-miot/assets/668926/57e1e9c5-20c4-4a26-9c2e-f21d7a421732)
+![board_front](https://github.com/user-attachments/assets/5790b799-b9a1-4910-9c55-a3fa4fd6f077)
+![board_back](https://github.com/user-attachments/assets/8ec4145b-5718-4c58-a8ac-3c4dc434eaf1)
 ![pinout](https://github.com/dhewg/esphome-miot/assets/668926/1c8f340e-78b3-48c9-b017-879303b57fc7)
 
 # Flashing
