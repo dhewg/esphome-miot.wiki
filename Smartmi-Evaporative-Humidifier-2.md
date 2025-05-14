@@ -29,7 +29,7 @@ First, download the original firmware (preferably twice and compare the files to
 ![swappy-20250513_205235](https://github.com/user-attachments/assets/9bd27813-5630-4c33-b743-b3e187fee68f)
 
 
-Then flash the new firmware using ESPHome:
+Then flash the new esphome firmware:
 ![swappy-20250513_205258](https://github.com/user-attachments/assets/b7126fc2-3685-4ded-b9ef-3c628af1bf2b)
 
 
