@@ -31,7 +31,7 @@ If you want the option to switch back to the original Wifi module you need to wi
 
 The yaml file contains some controls that are more or less redundant and therefore hidden (internal).
 
-
+# Pictures
 ![IMG_20250801_155759485_HDR_e](https://github.com/user-attachments/assets/aac2960b-4afb-462f-915e-2035573cc829)
 ![IMG_20250802_184239837_HDR](https://github.com/user-attachments/assets/4b6dc5b2-bb2a-4150-b348-a64b41ce8f72)
 
