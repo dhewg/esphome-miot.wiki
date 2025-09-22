@@ -1,6 +1,6 @@
 Based on the information presented here: https://github.com/dhewg/esphome-miot/issues/57
 
-Things to make sure: provide enough power from the UART, in some cases mine was some cases like only ~1.5V when i plugged in directly to the main board. There must be some weird thing which i am not an expert, but i believe the USB/UART simply cant produce enough voltage if it needs to power on the whole board itself. 
+Things to make sure: provide enough power from the UART, in some cases mine was like only ~1.5V when i plugged in directly to the main board. There must be some weird thing which i am not an expert, but i believe the USB/UART simply cant produce enough voltage if it needs to power on the whole board itself. 
 
 ![alt](https://private-user-images.githubusercontent.com/2406488/491952026-f3b9ebff-a671-4b1b-bd9c-a017060cce82.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTg1MTY5ODEsIm5iZiI6MTc1ODUxNjY4MSwicGF0aCI6Ii8yNDA2NDg4LzQ5MTk1MjAyNi1mM2I5ZWJmZi1hNjcxLTRiMWItYmQ5Yy1hMDE3MDYwY2NlODIuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI1MDkyMiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNTA5MjJUMDQ1MTIxWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YmYxYWUwYjMwOGYzZjQ2OTU1YzAzYjNkMjZkOWUyN2NiNjk2ZWY5OWYyMWE3NTM2ZjU4ZjM0YTVjM2EzYjU0MyZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.igb5Ep1A4eMVHNA0CeNATWXLXXDdpA-M0EhGt_UY2X0)
 
