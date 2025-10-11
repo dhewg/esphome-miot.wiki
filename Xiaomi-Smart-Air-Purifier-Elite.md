@@ -1,0 +1,13 @@
+# Disassembly
+Full disassembly procedure is unknown, but the device is flash-able with partial disassembly, albeit a bit finicky.
+
+- Remove top grille according to manual;
+- Unscrew the 4 philips screws at the bottom;
+- Remove the PM sensor;
+- Put the device on its side and carefully pull the fan as much as possible, until the wires put pressure.
+
+Through the PM sensor door you should have access (using tweezers) to plug in DuPont wires.
+
+# Flashing
+<img width="400" alt="Pinout" src="https://github.com/user-attachments/assets/c0231533-86d7-42ce-8dd8-e107e8c47b74" />
+<img width="400" alt="Pinout" src="https://github.com/user-attachments/assets/3e5c3a82-5cfa-4096-bf7c-9e1804127f37" />
