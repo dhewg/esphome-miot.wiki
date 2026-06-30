@@ -11,3 +11,6 @@ Through the PM sensor door you should have access (using tweezers) to plug in Du
 # Flashing
 <img width="400" alt="Pinout" src="https://github.com/user-attachments/assets/c0231533-86d7-42ce-8dd8-e107e8c47b74" />
 <img width="400" alt="Pinout" src="https://github.com/user-attachments/assets/3e5c3a82-5cfa-4096-bf7c-9e1804127f37" />
+
+# Notes
+The Wi-Fi must be enabled before flashing, since the hardware-controlling MCU prevents 3v3 from reaching the ESP otherwise. To enable/disable Wi-Fi, hold the mode select and brightness button for 7 sec until it chimes.
