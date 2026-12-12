@@ -4,6 +4,7 @@ Full disassembly procedure is unknown, but the device is flash-able with partial
 - Remove top grille according to manual;
 - Unscrew the 4 philips screws at the bottom;
 - Remove the PM sensor;
+- There is a small white rubber cover above the PM sensor. Open that cover, remove the philips screw that can be found under that rubber cover;
 - Put the device on its side and carefully pull the fan as much as possible, until the wires put pressure.
 
 Through the PM sensor door you should have access (using tweezers) to plug in DuPont wires.
